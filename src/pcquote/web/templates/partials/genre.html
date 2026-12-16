@@ -1,0 +1,15 @@
+{% if show_genres %}
+<fieldset class="field genres">
+  <legend>주로 하는 게임 장르</legend>
+  <label class="genre">
+    <input type="radio" name="genre" value="" checked>
+    <span><strong>상관없음</strong><small>게임 전반 기본 배분</small></span>
+  </label>
+  {% for g in genres %}
+  <label class="genre">
+    <input type="radio" name="genre" value="{{ g.value }}">
+    <span><strong>{{ g.label }}</strong><small>{{ g.examples }}</small></span>
+  </label>
+  {% endfor %}
+</fieldset>
+{% endif %}

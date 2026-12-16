@@ -1,0 +1,54 @@
+<div class="card quote">
+  <div class="quote-head">
+    <div>
+      <h2>
+        {{ quote.purpose.label }}{% if quote.genre %} · {{ quote.genre.label }}{% endif %} 견적
+      </h2>
+      <p class="meta">예산 {{ quote.budget | won }}</p>
+    </div>
+    <div class="total">
+      <span class="total-label">합계</span>
+      <span class="total-value">{{ quote.total | won }}</span>
+      <span class="meta">남은 예산 {{ quote.remaining | won }}</span>
+    </div>
+  </div>
+
+  <div class="ratios" aria-label="예산 배분 비율">
+    {% for category, ratio in ratios %}
+      <span class="chip">{{ category.label }} {{ ratio | pct }}</span>
+    {% endfor %}
+  </div>
+
+  <table class="parts">
+    <thead>
+      <tr><th>부품</th><th>제품</th><th class="num">가격</th><th class="num">배정 예산</th></tr>
+    </thead>
+    <tbody>
+      {% for item in quote.items %}
+      <tr>
+        <td class="cat">{{ item.category.label }}</td>
+        <td>
+          {% if item.part.url %}
+            <a href="{{ item.part.url }}" target="_blank" rel="noopener">{{ item.part.name }}</a>
+          {% else %}
+            {{ item.part.name }}
+          {% endif %}
+        </td>
+        <td class="num">{{ item.part.price | won }}</td>
+        <td class="num muted">{{ item.allocated | won }}</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+
+  {% if quote.notes %}
+  <ul class="notes">
+    {% for note in quote.notes %}<li>{{ note }}</li>{% endfor %}
+  </ul>
+  {% endif %}
+  {% if quote.warnings %}
+  <ul class="notes warn">
+    {% for w in quote.warnings %}<li>{{ w }}</li>{% endfor %}
+  </ul>
+  {% endif %}
+</div>

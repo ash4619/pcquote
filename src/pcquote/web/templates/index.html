@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="card">
+  <h1>어떤 PC가 필요하세요?</h1>
+
+  {% if total_parts == 0 %}
+    <p class="notice warn">
+      부품 데이터가 없습니다. 터미널에서 <code>uv run pcquote crawl</code>
+      또는 <code>uv run pcquote seed-sample</code>을 먼저 실행하세요.
+    </p>
+  {% endif %}
+
+  <form hx-post="/quote" hx-target="#result" hx-indicator="#spinner" class="quote-form">
+    <label class="field">
+      <span>용도</span>
+      <select name="purpose" hx-get="/genres" hx-target="#genre-slot" hx-trigger="change">
+        {% for p in purposes %}
+          <option value="{{ p.value }}">{{ p.label }}</option>
+        {% endfor %}
+      </select>
+    </label>
+
+    <div id="genre-slot">
+      {% include "partials/genre.html" %}
+    </div>
+
+    <label class="field">
+      <span>예산</span>
+      <span class="budget-input">
+        <input type="number" name="budget_manwon" value="150" min="1" max="10000" step="1" required>
+        <span class="unit">만원</span>
+      </span>
+    </label>
+
+    <button type="submit">견적 추천받기</button>
+    <span id="spinner" class="htmx-indicator">계산 중…</span>
+  </form>
+
+  <p class="meta">
+    부품 {{ total_parts }}개
+    {% if last_updated %} · 가격 기준 {{ last_updated.strftime('%Y-%m-%d %H:%M') }}{% endif %}
+    {% if sample_data %} · <strong>샘플 데이터(예시 가격) 포함</strong>{% endif %}
+  </p>
+</section>
+
+<section id="result" aria-live="polite"></section>
+{% endblock %}
