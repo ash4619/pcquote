@@ -1,0 +1,75 @@
+{
+  "cpu": [
+    {"name": "AMD 라이젠5-5세대 7500F (라파엘) (멀티팩(정품))", "price": 185000, "spec": "AMD(소켓AM5) / 5nm / 6코어 / 12스레드 / 기본 클럭: 3.7GHz / L3 캐시: 32MB / TDP: 65W / DDR5 / 내장그래픽: 미탑재"},
+    {"name": "AMD 라이젠7-6세대 9800X3D (그래니트 릿지) (멀티팩(정품))", "price": 690000, "spec": "AMD(소켓AM5) / 4nm / 8코어 / 16스레드 / 기본 클럭: 4.7GHz / L3 캐시: 96MB / TDP: 120W / DDR5 / 내장그래픽: 탑재"},
+    {"name": "AMD 라이젠5-6세대 9600X (그래니트 릿지) (멀티팩(정품))", "price": 290000, "spec": "AMD(소켓AM5) / 4nm / 6코어 / 12스레드 / 기본 클럭: 3.9GHz / L3 캐시: 32MB / TDP: 65W / DDR5 / 내장그래픽: 탑재"},
+    {"name": "인텔 코어i5-14세대 14400 (랩터레이크 리프레시) (정품)", "price": 240000, "spec": "인텔(소켓1700) / 10nm / 10코어 / 16스레드 / 기본 클럭: 2.5GHz / PBP: 65W / DDR5,DDR4 / 내장그래픽: 탑재"},
+    {"name": "AMD 라이젠7-6세대 9700X (그래니트 릿지) (멀티팩(정품))", "price": 430000, "spec": "AMD(소켓AM5) / 4nm / 8코어 / 16스레드 / 기본 클럭: 3.8GHz / L3 캐시: 32MB / TDP: 65W / DDR5 / 내장그래픽: 탑재"},
+    {"name": "인텔 코어 울트라7 시리즈2 265K (애로우레이크) (정품)", "price": 480000, "spec": "인텔(소켓1851) / 3nm / 20코어 / 20스레드 / 기본 클럭: 3.9GHz / PBP: 125W / DDR5 / 내장그래픽: 탑재"},
+    {"name": "AMD 라이젠5-5세대 8500G (피닉스) (멀티팩(정품))", "price": 170000, "spec": "AMD(소켓AM5) / 4nm / 6코어 / 12스레드 / 기본 클럭: 3.5GHz / TDP: 65W / DDR5 / 내장그래픽: 탑재"},
+    {"name": "AMD 라이젠9-6세대 9950X (그래니트 릿지) (정품)", "price": 820000, "spec": "AMD(소켓AM5) / 4nm / 16코어 / 32스레드 / 기본 클럭: 4.3GHz / L3 캐시: 64MB / TDP: 170W / DDR5 / 내장그래픽: 탑재"},
+    {"name": "인텔 코어 울트라5 시리즈2 225F (애로우레이크) (정품)", "price": 230000, "spec": "인텔(소켓1851) / 3nm / 10코어 / 10스레드 / 기본 클럭: 3.3GHz / PBP: 65W / DDR5"},
+    {"name": "AMD 라이젠5-4세대 5600 (버미어) (멀티팩(정품))", "price": 110000, "spec": "AMD(소켓AM4) / 7nm / 6코어 / 12스레드 / 기본 클럭: 3.5GHz / TDP: 65W / DDR4 / 내장그래픽: 미탑재"}
+  ],
+  "mainboard": [
+    {"name": "ASRock B650M PRO RS 대원씨티에스", "price": 165000, "spec": "AMD(소켓AM5) / AMD B650 / M-ATX (24.4x24.4cm) / 전원부: 12+2+1페이즈 / DDR5 / 메모리 슬롯: 4개"},
+    {"name": "MSI PRO B760M-A DDR5 II", "price": 150000, "spec": "인텔(소켓1700) / 인텔 B760 / M-ATX (24.4x24.4cm) / DDR5 / 메모리 슬롯: 4개"},
+    {"name": "GIGABYTE A620M GAMING X 제이씨현", "price": 105000, "spec": "AMD(소켓AM5) / AMD A620 / M-ATX (24.4x24.4cm) / DDR5 / 메모리 슬롯: 4개"},
+    {"name": "ASUS TUF Gaming B850-PLUS WIFI 대원씨티에스", "price": 290000, "spec": "AMD(소켓AM5) / AMD B850 / ATX (30.5x24.4cm) / DDR5 / 메모리 슬롯: 4개"},
+    {"name": "MSI PRO B860M-A WIFI", "price": 190000, "spec": "인텔(소켓1851) / 인텔 B860 / M-ATX (24.4x24.4cm) / DDR5 / 메모리 슬롯: 4개"},
+    {"name": "ASUS ROG STRIX X870E-E GAMING WIFI 대원씨티에스", "price": 620000, "spec": "AMD(소켓AM5) / AMD X870E / ATX (30.5x24.4cm) / DDR5 / 메모리 슬롯: 4개"},
+    {"name": "GIGABYTE Z890 AORUS ELITE WIFI7 제이씨현", "price": 420000, "spec": "인텔(소켓1851) / 인텔 Z890 / ATX (30.5x24.4cm) / DDR5 / 메모리 슬롯: 4개"},
+    {"name": "ASRock B550M Pro4 에즈윈", "price": 95000, "spec": "AMD(소켓AM4) / AMD B550 / M-ATX (24.4x24.4cm) / DDR4 / 메모리 슬롯: 4개"},
+    {"name": "MSI PRO B760M-E DDR4", "price": 115000, "spec": "인텔(소켓1700) / 인텔 B760 / M-ATX (24.4x24.4cm) / DDR4 / 메모리 슬롯: 2개"},
+    {"name": "ASRock B650I Lightning WiFi", "price": 260000, "spec": "AMD(소켓AM5) / AMD B650 / M-ITX (17x17cm) / DDR5 / 메모리 슬롯: 2개"}
+  ],
+  "ram": [
+    {"name": "삼성전자 DDR5-5600 (16GB)", "price": 75000, "spec": "DDR5 / PC5-44800 / 16GB / 1개"},
+    {"name": "TeamGroup T-Force DDR5-6000 CL30 Delta RGB 패키지 (32GB(16Gx2))", "price": 145000, "spec": "DDR5 / PC5-48000 / 32GB(16Gx2) / 램타이밍: CL30"},
+    {"name": "G.SKILL DDR5-6000 CL30 TRIDENT Z5 NEO 패키지 (64GB(32Gx2))", "price": 290000, "spec": "DDR5 / PC5-48000 / 64GB(32Gx2) / 램타이밍: CL30"},
+    {"name": "삼성전자 DDR4-3200 (16GB)", "price": 52000, "spec": "DDR4 / PC4-25600 / 16GB / 1개"},
+    {"name": "TeamGroup T-Force DDR4-3200 CL16 Vulcan Z 패키지 (32GB(16Gx2))", "price": 98000, "spec": "DDR4 / PC4-25600 / 32GB(16Gx2) / 램타이밍: CL16"},
+    {"name": "ESSENCORE KLEVV DDR5-5600 CL46 패키지 (32GB(16Gx2))", "price": 130000, "spec": "DDR5 / PC5-44800 / 32GB(16Gx2) / 램타이밍: CL46"},
+    {"name": "삼성전자 DDR5-5600 패키지 (8GB)", "price": 42000, "spec": "DDR5 / PC5-44800 / 8GB / 1개"}
+  ],
+  "gpu": [
+    {"name": "MSI 지포스 RTX 5060 벤투스 2X OC D7 8GB", "price": 430000, "spec": "RTX 5060 / 4nm / GDDR7(DDR7) / 메모리 용량: 8GB / 사용전력: 최대 145W / 정격파워 550W 이상"},
+    {"name": "GIGABYTE 지포스 RTX 5070 WINDFORCE OC SFF D7 12GB 피씨디렉트", "price": 860000, "spec": "RTX 5070 / 4nm / GDDR7(DDR7) / 메모리 용량: 12GB / 사용전력: 최대 250W / 정격파워 650W 이상"},
+    {"name": "SAPPHIRE 라데온 RX 9060 XT PULSE D6 16GB", "price": 520000, "spec": "RX 9060 XT / 4nm / GDDR6 / 메모리 용량: 16GB / 사용전력: 최대 160W / 정격파워 550W 이상"},
+    {"name": "ASUS PRIME 지포스 RTX 5060 Ti O16G OC D7 16GB", "price": 620000, "spec": "RTX 5060 Ti / 4nm / GDDR7(DDR7) / 메모리 용량: 16GB / 사용전력: 최대 180W / 정격파워 600W 이상"},
+    {"name": "SAPPHIRE 라데온 RX 9070 XT PULSE D6 16GB", "price": 1020000, "spec": "RX 9070 XT / 4nm / GDDR6 / 메모리 용량: 16GB / 사용전력: 최대 304W / 정격파워 750W 이상"},
+    {"name": "MSI 지포스 RTX 5070 Ti 벤투스 3X OC D7 16GB", "price": 1290000, "spec": "RTX 5070 Ti / 4nm / GDDR7(DDR7) / 메모리 용량: 16GB / 사용전력: 최대 300W / 정격파워 750W 이상"},
+    {"name": "ASUS TUF Gaming 지포스 RTX 5080 O16G OC D7 16GB", "price": 1850000, "spec": "RTX 5080 / 4nm / GDDR7(DDR7) / 메모리 용량: 16GB / 사용전력: 최대 360W / 정격파워 850W 이상"},
+    {"name": "GIGABYTE 지포스 RTX 3050 WINDFORCE OC D6 6GB 제이씨현", "price": 230000, "spec": "RTX 3050 / 8nm / GDDR6 / 메모리 용량: 6GB / 사용전력: 최대 70W / 정격파워 300W 이상"},
+    {"name": "MSI 지포스 RTX 5090 게이밍 트리오 OC D7 32GB", "price": 3900000, "spec": "RTX 5090 / 4nm / GDDR7(DDR7) / 메모리 용량: 32GB / 사용전력: 최대 575W / 정격파워 1000W 이상"}
+  ],
+  "ssd": [
+    {"name": "Western Digital WD BLACK SN7100 M.2 NVMe (1TB)", "price": 115000, "spec": "M.2 (2280) / PCIe4.0x4 (64GT/s) / NVMe / TLC / 용량: 1TB"},
+    {"name": "삼성전자 990 PRO M.2 NVMe (2TB)", "price": 230000, "spec": "M.2 (2280) / PCIe4.0x4 (64GT/s) / NVMe / TLC / 용량: 2TB"},
+    {"name": "Crucial P310 M.2 NVMe (500GB)", "price": 58000, "spec": "M.2 (2280) / PCIe4.0x4 (64GT/s) / NVMe / QLC / 용량: 500GB"},
+    {"name": "SK하이닉스 Platinum P41 M.2 NVMe (2TB)", "price": 210000, "spec": "M.2 (2280) / PCIe4.0x4 (64GT/s) / NVMe / TLC / 용량: 2TB"},
+    {"name": "삼성전자 990 PRO M.2 NVMe (4TB)", "price": 430000, "spec": "M.2 (2280) / PCIe4.0x4 (64GT/s) / NVMe / TLC / 용량: 4TB"}
+  ],
+  "psu": [
+    {"name": "마이크로닉스 Classic II 풀체인지 700W 80PLUS브론즈 230V EU", "price": 75000, "spec": "ATX 파워 / 정격출력: 700W / 80PLUS 브론즈"},
+    {"name": "시소닉 NEW FOCUS V4 GX-850 GOLD Full Modular ATX3.1", "price": 165000, "spec": "ATX 파워 / 정격출력: 850W / 80PLUS 골드 / 풀모듈러"},
+    {"name": "마이크로닉스 Classic II 600W 80PLUS브론즈", "price": 62000, "spec": "ATX 파워 / 정격출력: 600W / 80PLUS 브론즈"},
+    {"name": "맥스엘리트 MAXWELL BARON 500W 80PLUS STANDARD", "price": 45000, "spec": "ATX 파워 / 정격출력: 500W / 80PLUS 스탠다드"},
+    {"name": "마이크로닉스 ASTRO II GD 750W 80PLUS골드 풀모듈러 ATX3.1", "price": 120000, "spec": "ATX 파워 / 정격출력: 750W / 80PLUS 골드 / 풀모듈러"},
+    {"name": "시소닉 VERTEX GX-1000 GOLD Full Modular ATX3.1", "price": 240000, "spec": "ATX 파워 / 정격출력: 1000W / 80PLUS 골드 / 풀모듈러"},
+    {"name": "시소닉 PRIME TX-1300 TITANIUM Full Modular", "price": 480000, "spec": "ATX 파워 / 정격출력: 1300W / 80PLUS 티타늄 / 풀모듈러"}
+  ],
+  "case": [
+    {"name": "darkFlash DLX22 MESH RGB 강화유리 (블랙)", "price": 68000, "spec": "PC케이스(ATX) / 미들타워 / 파워미포함 / 장착보드: 표준-ATX, Micro-ATX, Mini-ITX"},
+    {"name": "앱코 G30 트루포스 미니 (블랙)", "price": 39000, "spec": "PC케이스(M-ATX) / 미니타워 / 파워미포함 / 장착보드: Micro-ATX, Mini-ITX"},
+    {"name": "리안리 LANCOOL 217 (블랙)", "price": 125000, "spec": "PC케이스(ATX) / 미들타워 / 파워미포함 / 장착보드: Extended-ATX, 표준-ATX, Micro-ATX, Mini-ITX"},
+    {"name": "프랙탈디자인 North (차콜 블랙)", "price": 190000, "spec": "PC케이스(ATX) / 미들타워 / 파워미포함 / 장착보드: 표준-ATX, Micro-ATX, Mini-ITX"},
+    {"name": "쿨러마스터 NR200P V2 (블랙)", "price": 120000, "spec": "PC케이스(M-ITX) / 미니타워 / 파워미포함 / 장착보드: Mini-ITX"}
+  ],
+  "cooler": [
+    {"name": "PCCOOLER PALADIN 400 (블랙)", "price": 22000, "spec": "CPU 쿨러 / 공랭 / 싱글타워 / 팬 크기: 120mm"},
+    {"name": "Thermalright Phantom Spirit 120 SE ARGB", "price": 48000, "spec": "CPU 쿨러 / 공랭 / 듀얼타워 / 팬 크기: 120mm"},
+    {"name": "3RSYS Socoool RC1800 (블랙)", "price": 110000, "spec": "CPU 쿨러 / 수랭 / 2열 (240mm)"},
+    {"name": "ARCTIC Liquid Freezer III Pro 360 (블랙)", "price": 165000, "spec": "CPU 쿨러 / 수랭 / 3열 (360mm)"}
+  ]
+}
